@@ -1,0 +1,26 @@
+# Build output
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# Compiled artifacts
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.lib
+*.exp
+
+# Sensitive files — never commit
+*.hiv
+*.dmp
